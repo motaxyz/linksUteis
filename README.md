@@ -145,6 +145,7 @@ Este README reúne uma coleção de ferramentas úteis para designers, desenvolv
 - [GitEmoji](https://gitmoji.dev) – Prefixos para mensagens de commits
 - [Gitingest](https://gitingest.com) – Plataforma para gerar insights de repositórios Git (Gera a estrutura LLM do projeto)
 - [HtmlRev](https://htmlrev.com) – Template HTML gratuitos
+- [Matlack PDF Metadata Viewer](https://matlack.io/pdf-tools/pdf-metadata-viewer) – Consulta propriedades e metadados XMP de PDFs sem assinatura no navegador.
 - [Readme Generator](https://profile-readme-generator.com) - Gerador de Readme para perfil
 - [Softr Tools](https://www.softr.io/tools) – Coleção de ferramentas gratuitas para design, desenvolvimento e produtividade
 - [Temp Mail](https://temp-mail.org) – E-mails temporários
